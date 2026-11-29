@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-11-29T23:23:25.039959+00:00",
+    "generated": "2026-11-29T23:53:59.865384+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 44,
+    "total_threats": 45,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -235,6 +235,16 @@
       "count": 1,
       "severity": "low",
       "signature": "ET EXPLOIT HackingTrio UA (Hello, World)",
+      "protocol": "TCP",
+      "country": "PK"
+    },
+    {
+      "ip": "103.152.100.78",
+      "first_seen": "2026-11-29T23:44:59.559000+00:00",
+      "last_seen": "2026-11-29T23:44:59.559000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET EXPLOIT D-Link Devices Home Network Administration Protocol Command Execution",
       "protocol": "TCP",
       "country": "PK"
     },

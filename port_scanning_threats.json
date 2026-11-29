@@ -1,7 +1,7 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-11-29T22:22:14.307964+00:00",
+    "generated": "2026-11-29T22:52:49.953973+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "total_threats": 111,
     "expiry_days": 30,
@@ -339,16 +339,6 @@
       "country": "US"
     },
     {
-      "ip": "20.115.50.184",
-      "first_seen": "2026-10-30T22:35:03.956000+00:00",
-      "last_seen": "2026-10-30T22:35:03.956000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET SCAN Zmap User-Agent (Inbound)",
-      "protocol": "TCP",
-      "country": "US"
-    },
-    {
       "ip": "20.127.149.90",
       "first_seen": "2026-11-07T04:28:56.086000+00:00",
       "last_seen": "2026-11-07T04:28:56.086000+00:00",
@@ -622,6 +612,16 @@
       "ip": "52.167.144.159",
       "first_seen": "2026-11-16T22:21:05.646000+00:00",
       "last_seen": "2026-11-16T22:21:05.646000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN Bing Webcrawler User-Agent (BingBot)",
+      "protocol": "TCP",
+      "country": "US"
+    },
+    {
+      "ip": "52.167.144.163",
+      "first_seen": "2026-11-29T22:32:48.064000+00:00",
+      "last_seen": "2026-11-29T22:32:48.064000+00:00",
       "count": 1,
       "severity": "low",
       "signature": "ET SCAN Bing Webcrawler User-Agent (BingBot)",

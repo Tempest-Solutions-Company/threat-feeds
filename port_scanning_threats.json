@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-11-29T23:53:59.865384+00:00",
+    "generated": "2026-11-30T00:24:33.790292+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 110,
+    "total_threats": 111,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -443,6 +443,16 @@
       "first_seen": "2026-11-01T22:56:50.306000+00:00",
       "last_seen": "2026-11-20T00:03:29.141000+00:00",
       "count": 3,
+      "severity": "low",
+      "signature": "ET SCAN Bing Webcrawler User-Agent (BingBot)",
+      "protocol": "TCP",
+      "country": "US"
+    },
+    {
+      "ip": "40.77.167.150",
+      "first_seen": "2026-11-29T23:55:22.904000+00:00",
+      "last_seen": "2026-11-29T23:55:22.904000+00:00",
+      "count": 1,
       "severity": "low",
       "signature": "ET SCAN Bing Webcrawler User-Agent (BingBot)",
       "protocol": "TCP",

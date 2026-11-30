@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-11-30T20:21:05.874617+00:00",
+    "generated": "2026-11-30T20:51:43.020765+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 44,
+    "total_threats": 43,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -107,16 +107,6 @@
       "signature": "ET WEB_SERVER Tilde in URI - potential .php~ source disclosure vulnerability",
       "protocol": "TCP",
       "country": "US"
-    },
-    {
-      "ip": "45.138.12.88",
-      "first_seen": "2026-10-31T20:42:01.780000+00:00",
-      "last_seen": "2026-10-31T20:42:01.780000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET WEB_SERVER Possible XXE SYSTEM ENTITY in POST BODY.",
-      "protocol": "TCP",
-      "country": "HK"
     },
     {
       "ip": "45.144.52.239",

@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-11-30T06:34:44.502210+00:00",
+    "generated": "2026-11-30T07:05:19.441627+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 44,
+    "total_threats": 45,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -227,6 +227,16 @@
       "signature": "ET EXPLOIT HackingTrio UA (Hello, World)",
       "protocol": "TCP",
       "country": "PK"
+    },
+    {
+      "ip": "103.99.197.166",
+      "first_seen": "2026-11-30T06:36:19.018000+00:00",
+      "last_seen": "2026-11-30T06:36:19.018000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET EXPLOIT Netgear DGN Remote Command Execution",
+      "protocol": "TCP",
+      "country": "IN"
     },
     {
       "ip": "103.152.100.78",

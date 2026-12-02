@@ -1,7 +1,7 @@
 # Unknown Threat Feed
-# Generated: 2026-12-01T23:56:15.098847+00:00
+# Generated: 2026-12-02T00:26:50.366480+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 40
+# Total IPs: 39
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -46,4 +46,3 @@
 185.177.72.23 | LOW | ET WEB_SPECIFIC_APPS WordPress Plugin Gravity SMTP Unauthenticated REST API (CVE-2026-4020) | FR | 2026-11-16 | 2026-11-16 | 3
 185.177.72.31 | LOW | ETPRO WEB_SPECIFIC_APPS PHPUnit Arbitrary Code Execution (CVE-2017-9841) M1 | FR | 2026-11-21 | 2026-11-21 | 1
 185.218.86.21 | LOW | ET WEB_SPECIFIC_APPS WordPress Plugin Gravity SMTP Unauthenticated REST API (CVE-2026-4020) | HK | 2026-11-03 | 2026-11-07 | 2
-209.99.187.10 | LOW | ET WEB_SERVER allow_url_include PHP config option in uri | CH | 2026-11-02 | 2026-11-02 | 1

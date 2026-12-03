@@ -1,7 +1,7 @@
 # Port_Scanning Threat Feed
-# Generated: 2026-12-03T20:52:23.296800+00:00
+# Generated: 2026-12-03T21:22:58.775980+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 118
+# Total IPs: 119
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -116,6 +116,7 @@
 172.208.64.173 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-20 | 2026-11-20 | 1
 172.212.203.91 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-07 | 2026-11-07 | 1
 178.128.84.187 | LOW | ET SCAN Zmap User-Agent (Inbound) | SG | 2026-11-24 | 2026-11-24 | 1
+178.128.150.203 | LOW | ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML | US | 2026-12-03 | 2026-12-03 | 1
 180.93.226.114 | LOW | ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound | VN | 2026-11-22 | 2026-11-22 | 1
 188.253.121.166 | LOW | ET SCAN NETWORK Incoming Masscan detected | SG | 2026-11-30 | 2026-11-30 | 1
 195.178.110.159 | LOW | ET SCAN Zmap User-Agent (Inbound) | AD | 2026-11-08 | 2026-11-08 | 1

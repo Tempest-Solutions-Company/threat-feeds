@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-03T14:44:50.465144+00:00",
+    "generated": "2026-12-03T15:15:27.287744+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 114,
+    "total_threats": 116,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -329,6 +329,16 @@
       "country": "US"
     },
     {
+      "ip": "20.150.212.150",
+      "first_seen": "2026-12-03T15:00:15.792000+00:00",
+      "last_seen": "2026-12-03T15:00:15.792000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN Zmap User-Agent (Inbound)",
+      "protocol": "TCP",
+      "country": "US"
+    },
+    {
       "ip": "20.168.116.153",
       "first_seen": "2026-11-08T07:58:01.492000+00:00",
       "last_seen": "2026-11-25T06:35:13.808000+00:00",
@@ -355,6 +365,16 @@
       "count": 1,
       "severity": "low",
       "signature": "ET SCAN Zmap User-Agent (Inbound)",
+      "protocol": "TCP",
+      "country": "US"
+    },
+    {
+      "ip": "34.23.14.206",
+      "first_seen": "2026-12-03T15:11:25.183000+00:00",
+      "last_seen": "2026-12-03T15:11:25.183000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML",
       "protocol": "TCP",
       "country": "US"
     },

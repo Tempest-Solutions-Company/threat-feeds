@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "DNS_Attack",
-    "generated": "2026-12-04T11:10:21.706266+00:00",
+    "generated": "2026-12-04T11:40:55.718795+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 107,
+    "total_threats": 106,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -637,16 +637,6 @@
       "signature": "GPL DNS named version attempt",
       "protocol": "TCP",
       "country": "US"
-    },
-    {
-      "ip": "141.76.94.44",
-      "first_seen": "2026-11-04T11:27:09.495000+00:00",
-      "last_seen": "2026-11-28T16:14:20.586000+00:00",
-      "count": 10,
-      "severity": "low",
-      "signature": "GPL DNS named version attempt",
-      "protocol": "UDP",
-      "country": "DE"
     },
     {
       "ip": "147.185.133.75",

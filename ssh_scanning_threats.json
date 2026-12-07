@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "SSH_Scanning",
-    "generated": "2026-12-07T08:37:32.150463+00:00",
+    "generated": "2026-12-07T09:08:09.039267+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 207,
+    "total_threats": 209,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -37,16 +37,6 @@
       "signature": "ET SCAN Potential SSH Scan",
       "protocol": "TCP",
       "country": "SG"
-    },
-    {
-      "ip": "14.53.202.223",
-      "first_seen": "2026-11-07T08:56:15.654000+00:00",
-      "last_seen": "2026-11-12T22:33:14.310000+00:00",
-      "count": 23,
-      "severity": "medium",
-      "signature": "ET SCAN Potential SSH Scan",
-      "protocol": "TCP",
-      "country": "KR"
     },
     {
       "ip": "14.103.48.24",
@@ -897,6 +887,26 @@
       "signature": "ET SCAN Potential SSH Scan",
       "protocol": "TCP",
       "country": "IR"
+    },
+    {
+      "ip": "85.214.143.222",
+      "first_seen": "2026-12-07T08:39:34.633000+00:00",
+      "last_seen": "2026-12-07T08:39:34.633000+00:00",
+      "count": 1,
+      "severity": "medium",
+      "signature": "ET SCAN Potential SSH Scan",
+      "protocol": "TCP",
+      "country": "DE"
+    },
+    {
+      "ip": "85.216.81.75",
+      "first_seen": "2026-12-07T09:04:04.249000+00:00",
+      "last_seen": "2026-12-07T09:04:04.249000+00:00",
+      "count": 1,
+      "severity": "medium",
+      "signature": "ET SCAN Potential SSH Scan",
+      "protocol": "TCP",
+      "country": "DE"
     },
     {
       "ip": "88.214.23.100",
@@ -1967,6 +1977,16 @@
       "signature": "ET SCAN Potential SSH Scan",
       "protocol": "TCP",
       "country": "CN"
+    },
+    {
+      "ip": "206.42.56.228",
+      "first_seen": "2026-12-07T08:50:33.698000+00:00",
+      "last_seen": "2026-12-07T08:50:33.698000+00:00",
+      "count": 1,
+      "severity": "medium",
+      "signature": "ET SCAN Potential SSH Scan",
+      "protocol": "TCP",
+      "country": "BR"
     },
     {
       "ip": "206.75.13.194",

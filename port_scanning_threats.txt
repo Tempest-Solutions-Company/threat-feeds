@@ -1,7 +1,7 @@
 # Port_Scanning Threat Feed
-# Generated: 2026-12-07T05:03:10.676541+00:00
+# Generated: 2026-12-07T05:33:47.283753+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 125
+# Total IPs: 126
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -95,6 +95,7 @@
 95.108.213.211 | LOW | ET SCAN Yandex Webcrawler User-Agent (YandexBot) | RU | 2026-12-03 | 2026-12-03 | 1
 128.199.182.152 | LOW | ET SCAN LeakIX Inbound User-Agent | SG | 2026-11-19 | 2026-11-19 | 1
 134.33.65.66 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-28 | 2026-11-28 | 1
+134.122.47.222 | LOW | ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML | CA | 2026-12-07 | 2026-12-07 | 1
 136.119.111.189 | LOW | ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML | US | 2026-11-16 | 2026-11-16 | 1
 138.68.153.47 | LOW | ET SCAN Zmap User-Agent (Inbound) | GB | 2026-11-19 | 2026-11-19 | 1
 141.148.82.126 | LOW | ET SCAN Google Webcrawler User-Agent (Mediapartners-Google) | US | 2026-11-28 | 2026-11-29 | 2

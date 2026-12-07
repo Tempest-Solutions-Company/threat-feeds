@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-07T13:43:58.903235+00:00",
+    "generated": "2026-12-07T14:14:37.426120+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 126,
+    "total_threats": 127,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -842,6 +842,16 @@
       "ip": "85.217.140.48",
       "first_seen": "2026-11-28T08:24:44.528000+00:00",
       "last_seen": "2026-11-28T08:24:44.528000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN Suspicious User-Agent Containing Web Scan/er Likely Web Scanner",
+      "protocol": "TCP",
+      "country": "FR"
+    },
+    {
+      "ip": "85.217.140.52",
+      "first_seen": "2026-12-07T14:00:42.578000+00:00",
+      "last_seen": "2026-12-07T14:00:42.578000+00:00",
       "count": 1,
       "severity": "low",
       "signature": "ET SCAN Suspicious User-Agent Containing Web Scan/er Likely Web Scanner",

@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-07T23:26:26.418072+00:00",
+    "generated": "2026-12-07T23:57:03.708613+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 127,
+    "total_threats": 128,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -427,6 +427,16 @@
       "signature": "ET SCAN Bing Webcrawler User-Agent (BingBot)",
       "protocol": "TCP",
       "country": "US"
+    },
+    {
+      "ip": "37.19.195.82",
+      "first_seen": "2026-12-07T23:43:13.071000+00:00",
+      "last_seen": "2026-12-07T23:43:13.071000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML",
+      "protocol": "TCP",
+      "country": "AT"
     },
     {
       "ip": "40.67.165.176",

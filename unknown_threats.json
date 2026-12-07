@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-07T03:00:44.727866+00:00",
+    "generated": "2026-12-07T03:31:21.537012+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 38,
+    "total_threats": 37,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -347,16 +347,6 @@
       "signature": "ET WEB_SPECIFIC_APPS Vite Arbitrary File Read Via raw parameter (CVE-2025-30208)",
       "protocol": "TCP",
       "country": "CN"
-    },
-    {
-      "ip": "185.177.72.13",
-      "first_seen": "2026-11-07T03:09:42.286000+00:00",
-      "last_seen": "2026-11-07T03:09:42.286000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET WEB_SPECIFIC_APPS WordPress Plugin Gravity SMTP Unauthenticated REST API (CVE-2026-4020)",
-      "protocol": "TCP",
-      "country": "FR"
     },
     {
       "ip": "185.177.72.23",

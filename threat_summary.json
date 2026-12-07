@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated": "2026-12-07T01:03:17.919011+00:00",
+    "generated": "2026-12-07T01:33:55.584700+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "expiry_days": 30,
     "total_categories": 9,
-    "total_threats": 635,
-    "total_unique_ips": 623
+    "total_threats": 633,
+    "total_unique_ips": 621
   },
   "categories": {
     "Compromised_Host": {
@@ -57,11 +57,10 @@
       }
     },
     "DNS_Attack": {
-      "total_threats": 101,
-      "unique_ips": 101,
+      "total_threats": 99,
+      "unique_ips": 99,
       "severity_breakdown": {
-        "low": 100,
-        "medium": 1
+        "low": 99
       },
       "files": {
         "txt": "dns_attack_threats.txt",

@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-08T02:30:10.933001+00:00",
+    "generated": "2026-12-08T03:00:44.174879+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 37,
+    "total_threats": 36,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -309,16 +309,6 @@
       "country": "US"
     },
     {
-      "ip": "177.10.160.46",
-      "first_seen": "2026-11-08T02:46:40.742000+00:00",
-      "last_seen": "2026-11-08T02:46:40.742000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET WEB_SERVER /bin/sh In URI Possible Shell Command Execution Attempt",
-      "protocol": "TCP",
-      "country": "BR"
-    },
-    {
       "ip": "177.22.44.30",
       "first_seen": "2026-11-22T14:29:21.852000+00:00",
       "last_seen": "2026-11-22T14:29:21.852000+00:00",
@@ -361,8 +351,8 @@
     {
       "ip": "185.177.72.31",
       "first_seen": "2026-11-21T02:43:19.978000+00:00",
-      "last_seen": "2026-11-21T02:43:19.978000+00:00",
-      "count": 1,
+      "last_seen": "2026-12-08T02:31:36.948000+00:00",
+      "count": 2,
       "severity": "low",
       "signature": "ETPRO WEB_SPECIFIC_APPS PHPUnit Arbitrary Code Execution (CVE-2017-9841) M1",
       "protocol": "TCP",

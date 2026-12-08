@@ -1,7 +1,7 @@
 # Port_Scanning Threat Feed
-# Generated: 2026-12-08T01:28:57.024998+00:00
+# Generated: 2026-12-08T01:59:34.925493+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 128
+# Total IPs: 129
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -11,6 +11,7 @@
 4.148.17.168 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-23 | 2026-11-23 | 1
 4.148.240.228 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-09 | 2026-12-05 | 2
 4.150.194.44 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-12-01 | 2026-12-01 | 1
+4.150.202.139 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-12-08 | 2026-12-08 | 1
 4.236.164.36 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-11 | 2026-11-11 | 1
 4.249.18.31 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-27 | 2026-11-27 | 1
 13.89.123.66 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-14 | 2026-11-14 | 1
@@ -59,7 +60,6 @@
 40.77.167.179 | LOW | ET SCAN Bing Webcrawler User-Agent (BingBot) | US | 2026-11-15 | 2026-11-17 | 2
 40.80.202.9 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-22 | 2026-11-22 | 1
 40.80.204.71 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-22 | 2026-11-22 | 1
-40.80.204.121 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-08 | 2026-11-08 | 1
 40.90.233.136 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-12-02 | 2026-12-02 | 1
 40.119.29.247 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-09 | 2026-11-09 | 1
 40.119.41.160 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-14 | 2026-11-14 | 1
@@ -96,6 +96,7 @@
 85.217.140.52 | LOW | ET SCAN Suspicious User-Agent Containing Web Scan/er Likely Web Scanner | FR | 2026-12-07 | 2026-12-07 | 1
 87.250.224.232 | LOW | ET SCAN Yandex Webcrawler User-Agent (YandexBot) | RU | 2026-12-03 | 2026-12-03 | 1
 95.108.213.211 | LOW | ET SCAN Yandex Webcrawler User-Agent (YandexBot) | RU | 2026-12-03 | 2026-12-03 | 1
+104.248.130.34 | LOW | ET SCAN Zmap User-Agent (Inbound) | DE | 2026-12-08 | 2026-12-08 | 1
 128.199.182.152 | LOW | ET SCAN LeakIX Inbound User-Agent | SG | 2026-11-19 | 2026-11-19 | 1
 134.33.65.66 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-28 | 2026-11-28 | 1
 134.122.47.222 | LOW | ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML | CA | 2026-12-07 | 2026-12-07 | 1

@@ -1,7 +1,7 @@
 # Port_Scanning Threat Feed
-# Generated: 2026-12-09T18:51:34.400699+00:00
+# Generated: 2026-12-09T19:22:12.334759+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 128
+# Total IPs: 129
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -131,6 +131,7 @@
 198.74.56.135 | LOW | ET SCAN Rapid POP3 Connections - Possible Brute Force Attack | US | 2026-11-25 | 2026-11-25 | 1
 206.189.120.50 | LOW | ET SCAN Zmap User-Agent (Inbound) | GB | 2026-12-09 | 2026-12-09 | 1
 206.189.238.119 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-16 | 2026-11-16 | 1
+207.46.13.64 | LOW | ET SCAN Bing Webcrawler User-Agent (BingBot) | US | 2026-12-09 | 2026-12-09 | 1
 207.46.13.156 | LOW | ET SCAN Bing Webcrawler User-Agent (BingBot) | US | 2026-11-30 | 2026-11-30 | 1
 213.180.203.16 | LOW | ET SCAN Yandex Webcrawler User-Agent (YandexBot) | RU | 2026-12-03 | 2026-12-03 | 1
 213.180.203.224 | LOW | ET SCAN Yandex Webcrawler User-Agent (YandexBot) | RU | 2026-11-12 | 2026-11-12 | 1

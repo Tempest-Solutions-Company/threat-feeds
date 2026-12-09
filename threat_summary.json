@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated": "2026-12-09T10:09:57.722105+00:00",
+    "generated": "2026-12-09T10:40:36.797145+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "expiry_days": 30,
     "total_categories": 9,
@@ -21,10 +21,10 @@
       }
     },
     "SQL_Injection": {
-      "total_threats": 5,
-      "unique_ips": 5,
+      "total_threats": 4,
+      "unique_ips": 4,
       "severity_breakdown": {
-        "high": 5
+        "high": 4
       },
       "files": {
         "txt": "sql_injection_threats.txt",
@@ -45,10 +45,10 @@
       }
     },
     "SSH_Scanning": {
-      "total_threats": 214,
-      "unique_ips": 214,
+      "total_threats": 215,
+      "unique_ips": 215,
       "severity_breakdown": {
-        "medium": 214
+        "medium": 215
       },
       "files": {
         "txt": "ssh_scanning_threats.txt",

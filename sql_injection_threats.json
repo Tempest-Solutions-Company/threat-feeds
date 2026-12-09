@@ -1,23 +1,13 @@
 {
   "metadata": {
     "category": "SQL_Injection",
-    "generated": "2026-12-09T10:09:57.722105+00:00",
+    "generated": "2026-12-09T10:40:36.797145+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 5,
+    "total_threats": 4,
     "expiry_days": 30,
     "format_version": "1.0"
   },
   "threats": [
-    {
-      "ip": "46.101.125.72",
-      "first_seen": "2026-11-09T10:20:40.222000+00:00",
-      "last_seen": "2026-11-09T10:20:40.222000+00:00",
-      "count": 1,
-      "severity": "high",
-      "signature": "ET WEB_SERVER Possible SQL Injection UNION SELECT in HTTP Request Body",
-      "protocol": "TCP",
-      "country": "DE"
-    },
     {
       "ip": "76.71.171.67",
       "first_seen": "2026-11-09T12:15:56.060000+00:00",

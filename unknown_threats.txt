@@ -1,7 +1,7 @@
 # Unknown Threat Feed
-# Generated: 2026-12-09T02:30:27.200265+00:00
+# Generated: 2026-12-09T03:00:44.708065+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 34
+# Total IPs: 35
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -31,6 +31,7 @@
 144.48.130.82 | LOW | ET WEB_SERVER WGET Command Specifying Output in HTTP Headers | PK | 2026-12-06 | 2026-12-06 | 1
 149.102.230.138 | LOW | ET WEB_SERVER Wordpress Login Bruteforcing Detected | DE | 2026-11-16 | 2026-11-16 | 1
 151.243.11.35 | LOW | ET DROP Spamhaus DROP Listed Traffic Inbound group 33 | DE | 2026-12-06 | 2026-12-06 | 1
+153.117.127.47 | LOW | ET EXPLOIT HackingTrio UA (Hello, World) | PK | 2026-12-09 | 2026-12-09 | 1
 160.250.114.86 | LOW | ET EXPLOIT HackingTrio UA (Hello, World) | PK | 2026-11-14 | 2026-11-14 | 1
 169.40.142.54 | LOW | ET WEB_SPECIFIC_APPS WordPress Plugin Gravity SMTP Unauthenticated REST API (CVE-2026-4020) | FR | 2026-11-23 | 2026-11-23 | 1
 169.40.142.133 | LOW | ET WEB_SPECIFIC_APPS WordPress Plugin Gravity SMTP Unauthenticated REST API (CVE-2026-4020) | FR | 2026-11-28 | 2026-11-28 | 1

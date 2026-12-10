@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-10T01:25:57.281596+00:00",
+    "generated": "2026-12-10T01:56:34.433278+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 128,
+    "total_threats": 129,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -707,6 +707,16 @@
       "signature": "ET SCAN Zmap User-Agent (Inbound)",
       "protocol": "TCP",
       "country": "GB"
+    },
+    {
+      "ip": "65.108.244.66",
+      "first_seen": "2026-12-10T01:36:04.683000+00:00",
+      "last_seen": "2026-12-10T01:36:04.683000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound",
+      "protocol": "TCP",
+      "country": "FI"
     },
     {
       "ip": "66.240.223.214",

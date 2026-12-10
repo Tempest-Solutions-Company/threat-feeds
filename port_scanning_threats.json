@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-10T23:24:08.779331+00:00",
+    "generated": "2026-12-10T23:54:44.736847+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 129,
+    "total_threats": 130,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -142,6 +142,16 @@
       "ip": "20.46.228.250",
       "first_seen": "2026-11-12T02:04:22.258000+00:00",
       "last_seen": "2026-11-12T02:04:22.258000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN Zmap User-Agent (Inbound)",
+      "protocol": "TCP",
+      "country": "US"
+    },
+    {
+      "ip": "20.46.243.67",
+      "first_seen": "2026-12-10T23:48:13.859000+00:00",
+      "last_seen": "2026-12-10T23:48:13.859000+00:00",
       "count": 1,
       "severity": "low",
       "signature": "ET SCAN Zmap User-Agent (Inbound)",

@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-11T16:16:33.851872+00:00",
+    "generated": "2026-12-11T16:47:15.972873+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 33,
+    "total_threats": 34,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -97,6 +97,16 @@
       "signature": "GPL WEB_SERVER .htpasswd access",
       "protocol": "TCP",
       "country": "DE"
+    },
+    {
+      "ip": "92.205.212.128",
+      "first_seen": "2026-12-11T16:37:49.127000+00:00",
+      "last_seen": "2026-12-11T16:37:49.127000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET WEB_SERVER ColdFusion administrator access",
+      "protocol": "TCP",
+      "country": "FR"
     },
     {
       "ip": "93.152.224.190",

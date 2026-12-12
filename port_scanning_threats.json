@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-12T10:08:49.981184+00:00",
+    "generated": "2026-12-12T10:39:22.798942+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 129,
+    "total_threats": 128,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -757,16 +757,6 @@
       "signature": "ET SCAN NETWORK Incoming Masscan detected",
       "protocol": "TCP",
       "country": "GB"
-    },
-    {
-      "ip": "85.204.70.88",
-      "first_seen": "2026-11-12T10:09:29.077000+00:00",
-      "last_seen": "2026-11-12T10:09:29.077000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML",
-      "protocol": "TCP",
-      "country": "FR"
     },
     {
       "ip": "85.217.140.7",

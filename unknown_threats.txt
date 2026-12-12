@@ -1,7 +1,7 @@
 # Unknown Threat Feed
-# Generated: 2026-12-12T16:46:07.523092+00:00
+# Generated: 2026-12-12T17:16:42.950876+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 34
+# Total IPs: 35
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -25,6 +25,7 @@
 103.99.197.166 | LOW | ET EXPLOIT Netgear DGN Remote Command Execution | IN | 2026-11-30 | 2026-11-30 | 1
 103.152.100.78 | LOW | ET EXPLOIT D-Link Devices Home Network Administration Protocol Command Execution | PK | 2026-11-29 | 2026-11-29 | 1
 110.38.250.46 | LOW | ET EXPLOIT HackingTrio UA (Hello, World) | PK | 2026-11-30 | 2026-11-30 | 1
+115.201.241.74 | LOW | ET WEB_SERVER WGET Command Specifying Output in HTTP Headers | CN | 2026-12-12 | 2026-12-12 | 1
 134.122.115.43 | LOW | ET WEB_SPECIFIC_APPS WordPress Core wp2shell Remote Code Execution (CVE-2026-63030 & CVE-2026-60137) M1 | US | 2026-11-27 | 2026-11-27 | 1
 141.11.243.48 | LOW | ET WEB_SPECIFIC_APPS React Server Components React2Shell Unsafe Flight Protocol Property Access (CVE-2025-55182) | NL | 2026-12-10 | 2026-12-10 | 1
 144.48.130.82 | LOW | ET WEB_SERVER WGET Command Specifying Output in HTTP Headers | PK | 2026-12-06 | 2026-12-06 | 1

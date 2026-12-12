@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-12T16:46:07.523092+00:00",
+    "generated": "2026-12-12T17:16:42.950876+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 34,
+    "total_threats": 35,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -187,6 +187,16 @@
       "signature": "ET EXPLOIT HackingTrio UA (Hello, World)",
       "protocol": "TCP",
       "country": "PK"
+    },
+    {
+      "ip": "115.201.241.74",
+      "first_seen": "2026-12-12T17:14:31.289000+00:00",
+      "last_seen": "2026-12-12T17:14:31.289000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET WEB_SERVER WGET Command Specifying Output in HTTP Headers",
+      "protocol": "TCP",
+      "country": "CN"
     },
     {
       "ip": "134.122.115.43",

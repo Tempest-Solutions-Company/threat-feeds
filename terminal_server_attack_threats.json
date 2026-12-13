@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Terminal_Server_Attack",
-    "generated": "2026-12-13T00:45:45.577310+00:00",
+    "generated": "2026-12-13T01:16:18.948829+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 2,
+    "total_threats": 1,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -17,16 +17,6 @@
       "signature": "ET SCAN MS Terminal Server Traffic on Non-standard Port",
       "protocol": "TCP",
       "country": "SN"
-    },
-    {
-      "ip": "62.164.177.79",
-      "first_seen": "2026-11-13T00:53:15.510000+00:00",
-      "last_seen": "2026-11-13T00:53:15.510000+00:00",
-      "count": 1,
-      "severity": "medium",
-      "signature": "ET SCAN MS Terminal Server Traffic on Non-standard Port",
-      "protocol": "TCP",
-      "country": "NL"
     }
   ]
 }

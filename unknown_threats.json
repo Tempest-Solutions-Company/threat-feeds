@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-14T06:04:16.571268+00:00",
+    "generated": "2026-12-14T06:34:51.887844+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 36,
+    "total_threats": 37,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -177,6 +177,16 @@
       "signature": "ET EXPLOIT D-Link Devices Home Network Administration Protocol Command Execution",
       "protocol": "TCP",
       "country": "PK"
+    },
+    {
+      "ip": "103.153.183.245",
+      "first_seen": "2026-12-14T06:30:41.429000+00:00",
+      "last_seen": "2026-12-14T06:30:41.429000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "GPL WEB_SERVER .htpasswd access",
+      "protocol": "TCP",
+      "country": "US"
     },
     {
       "ip": "110.38.250.46",

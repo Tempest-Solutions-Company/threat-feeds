@@ -1,7 +1,7 @@
 # Port_Scanning Threat Feed
-# Generated: 2026-12-15T16:46:45.761602+00:00
+# Generated: 2026-12-15T17:17:21.157699+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 137
+# Total IPs: 138
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -82,6 +82,7 @@
 64.227.41.39 | LOW | ET SCAN Zmap User-Agent (Inbound) | GB | 2026-12-02 | 2026-12-02 | 1
 65.108.244.66 | LOW | ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound | FI | 2026-12-10 | 2026-12-10 | 1
 66.240.223.214 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-11-30 | 2026-11-30 | 1
+67.207.173.124 | LOW | ET SCAN SFTP/FTP Password Exposure via sftp-config.json | US | 2026-12-15 | 2026-12-15 | 1
 71.6.142.213 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-12-14 | 2026-12-14 | 1
 71.6.199.87 | LOW | ET SCAN Zmap User-Agent (Inbound) | US | 2026-12-08 | 2026-12-08 | 1
 83.217.174.36 | LOW | ET SCAN NETWORK Incoming Masscan detected | GB | 2026-11-24 | 2026-11-25 | 2

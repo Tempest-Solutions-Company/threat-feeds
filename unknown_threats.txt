@@ -1,7 +1,7 @@
 # Unknown Threat Feed
-# Generated: 2026-12-15T18:49:06.967095+00:00
+# Generated: 2026-12-15T19:19:46.625434+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 37
+# Total IPs: 38
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -13,6 +13,7 @@
 34.153.162.107 | LOW | ET WEB_SERVER Tilde in URI - potential .php~ source disclosure vulnerability | GB | 2026-11-21 | 2026-11-21 | 1
 35.229.107.117 | LOW | ET WEB_SERVER PHP Possible php Remote File Inclusion Attempt | US | 2026-11-18 | 2026-11-18 | 1
 35.237.119.141 | LOW | ET WEB_SERVER Next.js Middleware Authorization Bypass (CVE-2025-29927) | US | 2026-11-20 | 2026-11-20 | 1
+47.100.214.203 | LOW | ET WEB_SPECIFIC_APPS Vite Arbitrary File Read Via raw parameter (CVE-2025-30208) | CN | 2026-12-15 | 2026-12-15 | 1
 62.60.134.134 | LOW | ET DROP Spamhaus DROP Listed Traffic Inbound group 10 | IR | 2026-12-06 | 2026-12-06 | 1
 65.109.158.238 | LOW | ET WEB_SERVER Likely Malicious Request for /proc/self/environ | FI | 2026-11-25 | 2026-11-25 | 1
 92.205.212.128 | LOW | ET WEB_SERVER ColdFusion administrator access | FR | 2026-12-11 | 2026-12-11 | 1

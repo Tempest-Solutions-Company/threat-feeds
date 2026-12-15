@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-15T10:39:12.948045+00:00",
+    "generated": "2026-12-15T11:09:47.736328+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 36,
+    "total_threats": 37,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -257,6 +257,16 @@
       "signature": "ET EXPLOIT HackingTrio UA (Hello, World)",
       "protocol": "TCP",
       "country": "PK"
+    },
+    {
+      "ip": "159.65.179.34",
+      "first_seen": "2026-12-15T10:58:22.691000+00:00",
+      "last_seen": "2026-12-15T10:58:22.691000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET WEB_SPECIFIC_APPS WordPress Core wp2shell Remote Code Execution (CVE-2026-63030 & CVE-2026-60137) M1",
+      "protocol": "TCP",
+      "country": "US"
     },
     {
       "ip": "169.40.142.54",

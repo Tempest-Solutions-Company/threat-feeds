@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Compromised_Host",
-    "generated": "2026-12-16T23:15:57.150335+00:00",
+    "generated": "2026-12-16T23:46:31.353837+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 234,
+    "total_threats": 233,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -2337,16 +2337,6 @@
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 35",
       "protocol": "TCP",
       "country": "CL"
-    },
-    {
-      "ip": "221.194.148.34",
-      "first_seen": "2026-11-16T23:30:41.757000+00:00",
-      "last_seen": "2026-11-16T23:30:41.757000+00:00",
-      "count": 1,
-      "severity": "high",
-      "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 10",
-      "protocol": "TCP",
-      "country": "CN"
     }
   ]
 }

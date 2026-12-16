@@ -1,7 +1,7 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-16T05:33:28.007250+00:00",
+    "generated": "2026-12-16T06:04:01.228705+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "total_threats": 138,
     "expiry_days": 30,
@@ -969,16 +969,6 @@
       "country": "CA"
     },
     {
-      "ip": "136.119.111.189",
-      "first_seen": "2026-11-16T05:44:29.183000+00:00",
-      "last_seen": "2026-11-16T05:44:29.183000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML",
-      "protocol": "TCP",
-      "country": "US"
-    },
-    {
       "ip": "138.68.153.47",
       "first_seen": "2026-11-19T05:38:32.504000+00:00",
       "last_seen": "2026-11-19T05:38:32.504000+00:00",
@@ -1307,6 +1297,16 @@
       "signature": "ET SCAN NETWORK Incoming Masscan detected",
       "protocol": "TCP",
       "country": "SG"
+    },
+    {
+      "ip": "198.7.120.173",
+      "first_seen": "2026-12-16T05:59:06.138000+00:00",
+      "last_seen": "2026-12-16T05:59:06.138000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound",
+      "protocol": "TCP",
+      "country": "DE"
     },
     {
       "ip": "198.74.56.135",

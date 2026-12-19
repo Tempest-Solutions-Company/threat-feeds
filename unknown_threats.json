@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-19T07:05:04.916575+00:00",
+    "generated": "2026-12-19T07:35:37.700377+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 36,
+    "total_threats": 37,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -87,6 +87,16 @@
       "signature": "ET WEB_SERVER Likely Malicious Request for /proc/self/environ",
       "protocol": "TCP",
       "country": "FI"
+    },
+    {
+      "ip": "87.58.199.130",
+      "first_seen": "2026-12-19T07:24:51.868000+00:00",
+      "last_seen": "2026-12-19T07:24:51.868000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET EXPLOIT Vite Dev Server Virtual Module Remote Code Execution (CVE-2026-140097) M1",
+      "protocol": "TCP",
+      "country": "US"
     },
     {
       "ip": "92.205.212.128",

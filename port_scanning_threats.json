@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-19T06:03:59.489116+00:00",
+    "generated": "2026-12-19T06:34:32.369759+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 151,
+    "total_threats": 150,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -1027,16 +1027,6 @@
       "signature": "ET SCAN Zmap User-Agent (Inbound)",
       "protocol": "TCP",
       "country": "DE"
-    },
-    {
-      "ip": "128.199.182.152",
-      "first_seen": "2026-11-19T06:21:07.823000+00:00",
-      "last_seen": "2026-11-19T06:21:07.823000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET SCAN LeakIX Inbound User-Agent",
-      "protocol": "TCP",
-      "country": "SG"
     },
     {
       "ip": "134.33.65.66",

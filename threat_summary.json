@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generated": "2026-12-20T22:45:52.655780+00:00",
+    "generated": "2026-12-20T23:16:43.298272+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "expiry_days": 30,
     "total_categories": 9,
-    "total_threats": 807,
-    "total_unique_ips": 779
+    "total_threats": 805,
+    "total_unique_ips": 777
   },
   "categories": {
     "Compromised_Host": {
-      "total_threats": 275,
-      "unique_ips": 275,
+      "total_threats": 274,
+      "unique_ips": 274,
       "severity_breakdown": {
-        "high": 275
+        "high": 274
       },
       "files": {
         "txt": "compromised_host_threats.txt",
@@ -45,10 +45,10 @@
       }
     },
     "SSH_Scanning": {
-      "total_threats": 235,
-      "unique_ips": 235,
+      "total_threats": 234,
+      "unique_ips": 234,
       "severity_breakdown": {
-        "medium": 235
+        "medium": 234
       },
       "files": {
         "txt": "ssh_scanning_threats.txt",

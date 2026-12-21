@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generated": "2026-12-21T02:20:03.490802+00:00",
+    "generated": "2026-12-21T02:50:37.091461+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "expiry_days": 30,
     "total_categories": 9,
-    "total_threats": 805,
+    "total_threats": 804,
     "total_unique_ips": 777
   },
   "categories": {
     "Compromised_Host": {
-      "total_threats": 274,
-      "unique_ips": 274,
+      "total_threats": 275,
+      "unique_ips": 275,
       "severity_breakdown": {
-        "high": 274
+        "high": 275
       },
       "files": {
         "txt": "compromised_host_threats.txt",
@@ -69,10 +69,10 @@
       }
     },
     "Port_Scanning": {
-      "total_threats": 147,
-      "unique_ips": 147,
+      "total_threats": 146,
+      "unique_ips": 146,
       "severity_breakdown": {
-        "low": 147
+        "low": 146
       },
       "files": {
         "txt": "port_scanning_threats.txt",
@@ -105,10 +105,10 @@
       }
     },
     "Unknown": {
-      "total_threats": 36,
-      "unique_ips": 36,
+      "total_threats": 35,
+      "unique_ips": 35,
       "severity_breakdown": {
-        "low": 36
+        "low": 35
       },
       "files": {
         "txt": "unknown_threats.txt",

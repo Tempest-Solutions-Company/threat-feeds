@@ -1,7 +1,7 @@
 # Unknown Threat Feed
-# Generated: 2026-12-21T21:51:21.232664+00:00
+# Generated: 2026-12-21T22:21:51.930244+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 34
+# Total IPs: 33
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -9,7 +9,6 @@
 
 5.181.2.135 | LOW | GPL SMTP vrfy root | HR | 2026-11-24 | 2026-11-24 | 1
 31.129.22.164 | LOW | GPL SMTP vrfy root | PT | 2026-12-02 | 2026-12-03 | 2
-34.153.162.107 | LOW | ET WEB_SERVER Tilde in URI - potential .php~ source disclosure vulnerability | GB | 2026-11-21 | 2026-11-21 | 1
 47.100.214.203 | LOW | ET WEB_SPECIFIC_APPS Vite Arbitrary File Read Via raw parameter (CVE-2025-30208) | CN | 2026-12-15 | 2026-12-15 | 1
 62.60.134.134 | LOW | ET DROP Spamhaus DROP Listed Traffic Inbound group 10 | IR | 2026-12-06 | 2026-12-06 | 1
 65.109.158.238 | LOW | ET WEB_SERVER Likely Malicious Request for /proc/self/environ | FI | 2026-11-25 | 2026-11-25 | 1

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-22T23:15:24.778076+00:00",
+    "generated": "2026-12-22T23:45:57.712031+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "total_threats": 144,
     "expiry_days": 30,
@@ -232,6 +232,16 @@
       "ip": "20.80.92.87",
       "first_seen": "2026-12-13T17:25:58.664000+00:00",
       "last_seen": "2026-12-13T17:25:58.664000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN Zmap User-Agent (Inbound)",
+      "protocol": "TCP",
+      "country": "US"
+    },
+    {
+      "ip": "20.81.41.46",
+      "first_seen": "2026-12-22T23:20:29.274000+00:00",
+      "last_seen": "2026-12-22T23:20:29.274000+00:00",
       "count": 1,
       "severity": "low",
       "signature": "ET SCAN Zmap User-Agent (Inbound)",
@@ -1297,16 +1307,6 @@
       "signature": "ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML",
       "protocol": "TCP",
       "country": "US"
-    },
-    {
-      "ip": "180.93.226.114",
-      "first_seen": "2026-11-22T23:44:01.685000+00:00",
-      "last_seen": "2026-11-22T23:44:01.685000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET SCAN Laravel Debug Mode Information Disclosure Probe Inbound",
-      "protocol": "TCP",
-      "country": "VN"
     },
     {
       "ip": "188.166.68.252",

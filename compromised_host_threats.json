@@ -1,7 +1,7 @@
 {
   "metadata": {
     "category": "Compromised_Host",
-    "generated": "2026-12-24T17:15:18.561807+00:00",
+    "generated": "2026-12-24T17:45:49.946716+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "total_threats": 316,
     "expiry_days": 30,
@@ -127,16 +127,6 @@
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 31",
       "protocol": "TCP",
       "country": "JP"
-    },
-    {
-      "ip": "24.207.128.114",
-      "first_seen": "2026-11-24T17:26:20.673000+00:00",
-      "last_seen": "2026-11-24T23:04:14.024000+00:00",
-      "count": 2,
-      "severity": "high",
-      "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 10",
-      "protocol": "TCP",
-      "country": "US"
     },
     {
       "ip": "27.123.2.138",
@@ -1061,8 +1051,8 @@
     {
       "ip": "43.133.235.179",
       "first_seen": "2026-12-24T10:41:17.859000+00:00",
-      "last_seen": "2026-12-24T10:41:17.859000+00:00",
-      "count": 1,
+      "last_seen": "2026-12-24T17:41:05.774000+00:00",
+      "count": 2,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 48",
       "protocol": "TCP",
@@ -1135,6 +1125,16 @@
       "count": 11,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 48",
+      "protocol": "TCP",
+      "country": "KR"
+    },
+    {
+      "ip": "43.155.152.81",
+      "first_seen": "2026-12-24T17:27:13.396000+00:00",
+      "last_seen": "2026-12-24T17:27:13.396000+00:00",
+      "count": 1,
+      "severity": "high",
+      "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 49",
       "protocol": "TCP",
       "country": "KR"
     },
@@ -1321,8 +1321,8 @@
     {
       "ip": "49.51.244.64",
       "first_seen": "2026-12-24T00:08:21.017000+00:00",
-      "last_seen": "2026-12-24T16:11:24.559000+00:00",
-      "count": 10,
+      "last_seen": "2026-12-24T17:16:05.005000+00:00",
+      "count": 11,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 52",
       "protocol": "TCP",

@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Compromised_Host",
-    "generated": "2026-12-25T14:11:47.671198+00:00",
+    "generated": "2026-12-25T14:42:16.811740+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 321,
+    "total_threats": 322,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -41,8 +41,8 @@
     {
       "ip": "4.37.150.238",
       "first_seen": "2026-12-25T08:16:33.213000+00:00",
-      "last_seen": "2026-12-25T12:00:14.539000+00:00",
-      "count": 2,
+      "last_seen": "2026-12-25T14:23:21.607000+00:00",
+      "count": 3,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 51",
       "protocol": "TCP",
@@ -951,8 +951,8 @@
     {
       "ip": "37.204.209.136",
       "first_seen": "2026-12-20T20:07:48.695000+00:00",
-      "last_seen": "2026-12-24T07:41:28.558000+00:00",
-      "count": 9,
+      "last_seen": "2026-12-25T14:35:02.542000+00:00",
+      "count": 10,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 44",
       "protocol": "TCP",
@@ -2747,6 +2747,16 @@
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 27",
       "protocol": "TCP",
       "country": "FR"
+    },
+    {
+      "ip": "185.227.144.174",
+      "first_seen": "2026-12-25T14:12:27.846000+00:00",
+      "last_seen": "2026-12-25T14:12:27.846000+00:00",
+      "count": 1,
+      "severity": "high",
+      "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 27",
+      "protocol": "TCP",
+      "country": "FI"
     },
     {
       "ip": "186.121.202.52",

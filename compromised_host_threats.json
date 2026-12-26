@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Compromised_Host",
-    "generated": "2026-12-26T07:35:12.917727+00:00",
+    "generated": "2026-12-26T08:05:42.585156+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 324,
+    "total_threats": 323,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -595,16 +595,6 @@
       "count": 1,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 42",
-      "protocol": "TCP",
-      "country": "BE"
-    },
-    {
-      "ip": "35.210.125.227",
-      "first_seen": "2026-11-26T07:38:37.111000+00:00",
-      "last_seen": "2026-11-28T02:39:48.012000+00:00",
-      "count": 2,
-      "severity": "high",
-      "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 13",
       "protocol": "TCP",
       "country": "BE"
     },
@@ -1321,8 +1311,8 @@
     {
       "ip": "45.191.204.140",
       "first_seen": "2026-12-25T09:40:21.736000+00:00",
-      "last_seen": "2026-12-26T05:14:03.332000+00:00",
-      "count": 4,
+      "last_seen": "2026-12-26T07:49:56.517000+00:00",
+      "count": 5,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 52",
       "protocol": "TCP",
@@ -1771,8 +1761,8 @@
     {
       "ip": "101.32.216.220",
       "first_seen": "2026-12-23T11:12:54.850000+00:00",
-      "last_seen": "2026-12-26T07:01:21.816000+00:00",
-      "count": 17,
+      "last_seen": "2026-12-26T07:36:47.634000+00:00",
+      "count": 18,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 1",
       "protocol": "TCP",
@@ -3001,8 +2991,8 @@
     {
       "ip": "197.248.26.42",
       "first_seen": "2026-12-23T01:02:08.938000+00:00",
-      "last_seen": "2026-12-26T06:39:07.979000+00:00",
-      "count": 12,
+      "last_seen": "2026-12-26T08:01:26.219000+00:00",
+      "count": 13,
       "severity": "high",
       "signature": "ET COMPROMISED Known Compromised or Hostile Host Traffic group 31",
       "protocol": "TCP",

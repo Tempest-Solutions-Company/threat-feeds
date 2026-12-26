@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "SSH_Scanning",
-    "generated": "2026-12-26T01:49:34.819177+00:00",
+    "generated": "2026-12-26T02:20:02.836980+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 247,
+    "total_threats": 248,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -1047,6 +1047,16 @@
       "signature": "ET SCAN Potential SSH Scan",
       "protocol": "TCP",
       "country": "VN"
+    },
+    {
+      "ip": "103.69.149.110",
+      "first_seen": "2026-12-26T02:04:38.551000+00:00",
+      "last_seen": "2026-12-26T02:04:38.551000+00:00",
+      "count": 1,
+      "severity": "medium",
+      "signature": "ET SCAN Potential SSH Scan",
+      "protocol": "TCP",
+      "country": "BD"
     },
     {
       "ip": "103.97.135.244",

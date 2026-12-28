@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-28T09:07:05.224054+00:00",
+    "generated": "2026-12-28T09:37:36.757472+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 28,
+    "total_threats": 27,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -217,16 +217,6 @@
       "signature": "ET WEB_SPECIFIC_APPS WordPress Core wp2shell Remote Code Execution (CVE-2026-63030 & CVE-2026-60137) M1",
       "protocol": "TCP",
       "country": "US"
-    },
-    {
-      "ip": "169.40.142.133",
-      "first_seen": "2026-11-28T09:08:03.392000+00:00",
-      "last_seen": "2026-11-28T09:08:03.392000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET WEB_SPECIFIC_APPS WordPress Plugin Gravity SMTP Unauthenticated REST API (CVE-2026-4020)",
-      "protocol": "TCP",
-      "country": "FR"
     },
     {
       "ip": "182.92.21.170",

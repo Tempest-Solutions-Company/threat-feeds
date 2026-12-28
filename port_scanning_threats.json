@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2026-12-28T07:05:01.664938+00:00",
+    "generated": "2026-12-28T07:35:32.106427+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 141,
+    "total_threats": 140,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -961,8 +961,8 @@
     {
       "ip": "129.153.35.37",
       "first_seen": "2026-12-26T07:12:15.439000+00:00",
-      "last_seen": "2026-12-26T07:12:15.439000+00:00",
-      "count": 1,
+      "last_seen": "2026-12-28T07:13:52.629000+00:00",
+      "count": 2,
       "severity": "low",
       "signature": "ET SCAN Google Webcrawler User-Agent (Mediapartners-Google)",
       "protocol": "TCP",
@@ -997,16 +997,6 @@
       "signature": "ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML",
       "protocol": "TCP",
       "country": "CA"
-    },
-    {
-      "ip": "141.148.82.126",
-      "first_seen": "2026-11-28T07:12:04.647000+00:00",
-      "last_seen": "2026-11-29T07:11:49.232000+00:00",
-      "count": 2,
-      "severity": "low",
-      "signature": "ET SCAN Google Webcrawler User-Agent (Mediapartners-Google)",
-      "protocol": "TCP",
-      "country": "US"
     },
     {
       "ip": "142.93.224.243",

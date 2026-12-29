@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-29T07:35:19.618389+00:00",
+    "generated": "2026-12-29T08:05:49.946701+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 26,
+    "total_threats": 27,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -187,6 +187,16 @@
       "signature": "ET EXPLOIT HackingTrio UA (Hello, World)",
       "protocol": "TCP",
       "country": "PK"
+    },
+    {
+      "ip": "156.9.125.153",
+      "first_seen": "2026-12-29T07:56:10.560000+00:00",
+      "last_seen": "2026-12-29T07:56:10.560000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET EXPLOIT Microsoft IIS ASP.NET NemesIIS Cookieless Overlong UTF-8 Bypass (CVE-2026-142748) M1",
+      "protocol": "TCP",
+      "country": "DE"
     },
     {
       "ip": "157.230.230.247",

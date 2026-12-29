@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-29T05:02:49.118539+00:00",
+    "generated": "2026-12-29T05:33:19.426946+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 27,
+    "total_threats": 26,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -57,16 +57,6 @@
       "signature": "ET WEB_SERVER ColdFusion administrator access",
       "protocol": "TCP",
       "country": "FR"
-    },
-    {
-      "ip": "93.152.224.190",
-      "first_seen": "2026-11-29T05:02:55.242000+00:00",
-      "last_seen": "2026-11-29T05:02:55.242000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET WEB_SPECIFIC_APPS React Server Components React2Shell Unsafe Flight Protocol Property Access (CVE-2025-55182)",
-      "protocol": "TCP",
-      "country": "DE"
     },
     {
       "ip": "103.99.197.166",

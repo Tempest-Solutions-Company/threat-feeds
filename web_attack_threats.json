@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Web_Attack",
-    "generated": "2026-12-29T19:48:01.276219+00:00",
+    "generated": "2026-12-29T20:18:32.396693+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 10,
+    "total_threats": 11,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -17,6 +17,16 @@
       "signature": "ET WEB_SERVER WEB-PHP phpinfo access",
       "protocol": "TCP",
       "country": "AU"
+    },
+    {
+      "ip": "20.77.1.209",
+      "first_seen": "2026-12-29T19:56:10.372000+00:00",
+      "last_seen": "2026-12-29T19:56:10.372000+00:00",
+      "count": 1,
+      "severity": "high",
+      "signature": "ET WEB_SERVER WEB-PHP phpinfo access",
+      "protocol": "TCP",
+      "country": "GB"
     },
     {
       "ip": "84.233.212.19",

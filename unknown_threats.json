@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-30T07:35:21.619446+00:00",
+    "generated": "2026-12-30T08:05:51.371391+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 27,
+    "total_threats": 28,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -247,6 +247,16 @@
       "signature": "ET EXPLOIT Microsoft IIS ASP.NET Cookieless Path Traversal (CVE-2026-105519) M1",
       "protocol": "TCP",
       "country": "FR"
+    },
+    {
+      "ip": "200.46.104.179",
+      "first_seen": "2026-12-30T08:04:14.271000+00:00",
+      "last_seen": "2026-12-30T08:04:14.271000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET WEB_SERVER WebShell Generic - wget http - POST",
+      "protocol": "TCP",
+      "country": "PA"
     },
     {
       "ip": "202.47.52.83",

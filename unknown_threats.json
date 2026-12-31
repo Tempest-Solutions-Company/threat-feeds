@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2026-12-31T09:37:29.888393+00:00",
+    "generated": "2026-12-31T10:07:59.629160+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 27,
+    "total_threats": 28,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -37,6 +37,16 @@
       "signature": "ET DROP Spamhaus DROP Listed Traffic Inbound group 10",
       "protocol": "TCP",
       "country": "IR"
+    },
+    {
+      "ip": "73.131.79.193",
+      "first_seen": "2026-12-31T09:48:06.427000+00:00",
+      "last_seen": "2026-12-31T09:48:06.427000+00:00",
+      "count": 1,
+      "severity": "high",
+      "signature": "ET EXPLOIT D-Link DSL-2750B - OS Command Injection",
+      "protocol": "TCP",
+      "country": "US"
     },
     {
       "ip": "87.58.199.130",

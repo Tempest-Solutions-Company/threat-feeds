@@ -1,7 +1,7 @@
 # Unknown Threat Feed
-# Generated: 2027-01-01T06:34:10.847934+00:00
+# Generated: 2027-01-01T07:04:40.070798+00:00
 # Source: Ethical Threat Feeds by Devs, for Devs
-# Total IPs: 28
+# Total IPs: 27
 # Expiry: 30 days rolling window
 #
 # Format: IP_ADDRESS | SEVERITY | SIGNATURE | COUNTRY | FIRST_SEEN | LAST_SEEN | COUNT
@@ -27,7 +27,6 @@
 156.9.125.153 | LOW | ET EXPLOIT Microsoft IIS ASP.NET NemesIIS Cookieless Overlong UTF-8 Bypass (CVE-2026-142748) M1 | DE | 2026-12-29 | 2026-12-30 | 4
 157.230.230.247 | LOW | ET EXPLOIT Cisco ASA/Firepower Unauthenticated File Read (CVE-2020-3452) M2 | US | 2026-12-16 | 2026-12-16 | 1
 159.65.179.34 | LOW | ET WEB_SPECIFIC_APPS WordPress Core wp2shell Remote Code Execution (CVE-2026-63030 & CVE-2026-60137) M1 | US | 2026-12-15 | 2026-12-15 | 1
-182.92.21.170 | LOW | ET WEB_SPECIFIC_APPS Vite Arbitrary File Read Via raw parameter (CVE-2025-30208) | CN | 2026-12-02 | 2026-12-02 | 1
 185.177.72.51 | LOW | ET WEB_SPECIFIC_APPS WordPress Plugin Gravity SMTP Unauthenticated REST API (CVE-2026-4020) | FR | 2026-12-04 | 2026-12-08 | 3
 193.47.62.120 | LOW | ET WEB_SPECIFIC_APPS WordPress Plugin Gravity SMTP Unauthenticated REST API (CVE-2026-4020) | AD | 2026-12-18 | 2026-12-23 | 10
 194.163.189.53 | LOW | ET EXPLOIT Microsoft IIS ASP.NET Cookieless Path Traversal (CVE-2026-105519) M1 | FR | 2026-12-27 | 2026-12-28 | 4

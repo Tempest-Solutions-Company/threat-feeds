@@ -1,9 +1,9 @@
 {
   "metadata": {
     "category": "Unknown",
-    "generated": "2027-01-01T06:34:10.847934+00:00",
+    "generated": "2027-01-01T07:04:40.070798+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
-    "total_threats": 28,
+    "total_threats": 27,
     "expiry_days": 30,
     "format_version": "1.0"
   },
@@ -207,16 +207,6 @@
       "signature": "ET WEB_SPECIFIC_APPS WordPress Core wp2shell Remote Code Execution (CVE-2026-63030 & CVE-2026-60137) M1",
       "protocol": "TCP",
       "country": "US"
-    },
-    {
-      "ip": "182.92.21.170",
-      "first_seen": "2026-12-02T06:52:24.621000+00:00",
-      "last_seen": "2026-12-02T06:52:24.621000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET WEB_SPECIFIC_APPS Vite Arbitrary File Read Via raw parameter (CVE-2025-30208)",
-      "protocol": "TCP",
-      "country": "CN"
     },
     {
       "ip": "185.177.72.51",

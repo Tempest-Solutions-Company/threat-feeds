@@ -1,7 +1,7 @@
 {
   "metadata": {
     "category": "Port_Scanning",
-    "generated": "2027-01-02T06:34:09.579947+00:00",
+    "generated": "2027-01-02T07:04:38.634694+00:00",
     "source": "Ethical Threat Feeds by Devs, for Devs",
     "total_threats": 142,
     "expiry_days": 30,
@@ -272,16 +272,6 @@
       "ip": "34.23.14.206",
       "first_seen": "2026-12-03T15:11:25.183000+00:00",
       "last_seen": "2026-12-03T15:11:25.183000+00:00",
-      "count": 1,
-      "severity": "low",
-      "signature": "ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML",
-      "protocol": "TCP",
-      "country": "US"
-    },
-    {
-      "ip": "34.134.104.202",
-      "first_seen": "2026-12-03T07:02:26.253000+00:00",
-      "last_seen": "2026-12-03T07:02:26.253000+00:00",
       "count": 1,
       "severity": "low",
       "signature": "ET SCAN WordPress Scanner Performing Multiple Requests to Windows Live Writer XML",
@@ -752,6 +742,16 @@
       "ip": "52.167.144.207",
       "first_seen": "2026-12-31T19:44:38.777000+00:00",
       "last_seen": "2026-12-31T19:44:38.777000+00:00",
+      "count": 1,
+      "severity": "low",
+      "signature": "ET SCAN Bing Webcrawler User-Agent (BingBot)",
+      "protocol": "TCP",
+      "country": "US"
+    },
+    {
+      "ip": "52.167.144.213",
+      "first_seen": "2027-01-02T07:01:25.194000+00:00",
+      "last_seen": "2027-01-02T07:01:25.194000+00:00",
       "count": 1,
       "severity": "low",
       "signature": "ET SCAN Bing Webcrawler User-Agent (BingBot)",
